@@ -21,9 +21,9 @@ services:
     volumes:
       - /tmp/.X11-unix:/tmp/.X11-unix:rw
       - /dev:/dev
-      - ./PX4-SITL/:/home/dev/ws/src/PX4-SITL/
-      - ./log:/home/dev/ws/log/
-      - ./install:/home/dev/ws/install/
-      - ./build:/home/dev/ws/build/
+      - ./src:/root/ws/src/sitl/
+      - ./log:/root/ws/log/
+      - ./install:/root/ws/install/
+      - ./build:/root/ws/build/
     stdin_open: true
     tty: true

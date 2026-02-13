@@ -1,0 +1,10 @@
+[submodule "src/lame_follower"]
+	path = src/lame_follower
+	url = https://github.com/polimi-saslab/lame-follower.git
+[submodule "src/keyboard"]
+	path = src/keyboard
+	url = https://github.com/cmower/ros2-keyboard.git
+[submodule "src/px4_ros_bridge"]
+	path = src/px4_ros_bridge
+	url = https://github.com/polimi-saslab/px4_ros_bridge.git
+	branch = sitl
