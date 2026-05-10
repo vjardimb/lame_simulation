@@ -54,31 +54,6 @@ fi
 
 cd ~
 
-# Install QGroundControl dependencies
-print_info "Installing QGroundControl dependencies..."
-sudo usermod -a -G dialout $USER
-sudo apt-get remove modemmanager -y
-install_package "gstreamer1.0-plugins-bad"
-install_package "gstreamer1.0-libav"
-install_package "gstreamer1.0-gl"
-install_package "libfuse2"
-install_package "libxcb-xinerama0"
-install_package "libxkbcommon-x11-0"
-install_package "libxcb-cursor0"
-install_package "ca-certificates"
-install_package "curl"
-
-print_success "QGC, and PX4 firmware installation completed."
-
-# Make QGroundControl executable
-print_info "Downloading QGroundControl AppImage..."
-curl -fsSL -o ~/QGroundControl.AppImage \
-    https://d176tv9ibo4jno.cloudfront.net/latest/QGroundControl-x86_64.AppImage
-
-print_info "Making QGroundControl executable..."
-chmod +x ~/QGroundControl.AppImage
-check_success "Failed to make QGroundControl executable."
-
 # Install Micro-XRCE-DDS-Agent
 print_info "Cloning and installing Micro-XRCE-DDS-Agent..."
 if [ -d "Micro-XRCE-DDS-Agent" ]; then

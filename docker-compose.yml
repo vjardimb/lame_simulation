@@ -2,9 +2,9 @@ services:
   px4-simulation:
     build:
       context: .
-      dockerfile: docker/Dockerfile
+      dockerfile: Dockerfile
       args:
-        USERNAME: dev
+        # USERNAME: dev
         USER_UID: ${UID:-1000}
         USER_GID: ${GID:-1000}
         GIT_ACCESS_TOKEN: ${GIT_ACCESS_TOKEN}

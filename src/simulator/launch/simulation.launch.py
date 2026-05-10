@@ -76,7 +76,7 @@ def launch_setup(context, *args, **kwargs):
     )
 
     controller_dir = get_package_share_directory('lame_controller')
-    launcher_path = os.path.join(controller_dir, "launch", "lame_follower.launch.py")
+    launcher_path = os.path.join(controller_dir, "launch", "lame_follower_py.launch.py")
 
 
     lame_follower_launcher = IncludeLaunchDescription(
@@ -92,7 +92,7 @@ def launch_setup(context, *args, **kwargs):
         px4_gz_sim,
         xrce_agent,
         px4_ros_bridge,
-        lame_follower_launcher
+        # lame_follower_launcher
     ]
 
 def generate_launch_description():
